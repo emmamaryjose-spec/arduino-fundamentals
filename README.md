@@ -35,3 +35,31 @@ To develop practical skills in microcontroller programming, hardware interfacing
 - Sequential control of three LEDs
 - Arrays and loops for efficient GPIO programming
 - Modular embedded programming fundamentals
+### 05. Button Toggle LED
+- Toggles an LED ON and OFF using a single push button.
+- Detects falling edges to identify new button presses.
+- Retains the LED state after the button is released.
+
+**Concepts:** Digital input, internal pull-up resistors, edge detection and state toggling.
+
+### 06. Three Mode LED Controller
+- Cycles through three LEDs using a single push button.
+- Uses modulo arithmetic to cycle through operating modes.
+- Activates only the LED corresponding to the current mode.
+
+**Concepts:** Arrays, edge detection, modulo arithmetic and basic state machines.
+
+**Note:** Projects 05 and 06 use basic edge detection without software debouncing. Mechanical switch bounce may cause unintended transitions.
+
+### 07. Independent LED Timing
+- Controls two LEDs with independent timing intervals of 500 ms and 1000 ms.
+- Uses `millis()` instead of `delay()`.
+- Maintains separate timing and state variables for each LED.
+
+**Concepts:** Non-blocking programming and independent timing.
+
+### 08. Three LED Multitasking
+- Controls three LEDs with independent timing intervals of 200 ms, 500 ms and 1000 ms.
+- Executes multiple LED control tasks without blocking delays.
+
+**Concepts:** Cooperative multitasking, timing management and non-blocking programming.
