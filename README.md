@@ -63,3 +63,35 @@ To develop practical skills in microcontroller programming, hardware interfacing
 - Executes multiple LED control tasks without blocking delays.
 
 **Concepts:** Cooperative multitasking, timing management and non-blocking programming.
+
+## 09. Analog Input Using Potentiometer
+
+- Reads analog voltage from a potentiometer connected to A0.
+- Converts the input voltage into a digital value using the ADC.
+- Displays raw ADC readings on the Serial Monitor.
+
+**Concepts:** Analog input, ADC resolution, potentiometer interfacing
+and serial communication.
+
+## 10. Digital Voltmeter
+
+- Measures analog voltage using a potentiometer.
+- Converts 10-bit ADC readings into voltage using a nominal 5 V reference.
+- Displays both raw ADC readings and calculated voltage on the Serial Monitor.
+
+**Conversion formula:**
+
+Voltage = (ADC Reading × 5.0) / 1023.0
+
+**Concepts:** ADC conversion, floating-point arithmetic,
+voltage measurement and serial output.
+
+## 11. Serial ADC Streaming
+
+- Continuously samples analog input from a potentiometer.
+- Uses millis() for non-blocking sampling at 10 ms intervals.
+- Transmits raw ADC readings through serial communication at 115200 baud.
+- Targets a sampling rate of 100 samples per second.
+
+**Concepts:** Non-blocking sampling, serial data transmission,
+sampling frequency and timing management.
